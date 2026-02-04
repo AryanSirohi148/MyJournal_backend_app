@@ -1,0 +1,30 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: journaldb
+      auto-index-creation: true
+
+  main:
+    allow-circular-references: true
+
+  mail:
+    host: smtp.gmail.com   #host mean who is your mail provider
+    port: 587
+    username: cricbuzzlived@gmail.com
+    password: mixt rbwe foob gqap
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:  #start transport layer security
+            enable: true   #hamri machine and email server jo data exchange hoga vo encrypted hoga ki nhi
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+
+

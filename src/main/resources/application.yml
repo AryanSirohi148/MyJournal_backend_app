@@ -1,0 +1,6 @@
+#both properties and yml can run at same time, if same properties written in both then .properties given preferece and command line have maximum preference
+
+
+spring:
+  profiles:
+    active: dev        #we can also change it thorugh command line or thorugh writing "spring.profiles.active=dev" in environment varible in edit configrurigation in intllj
